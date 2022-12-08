@@ -1,0 +1,2 @@
+Welcome to the Best-foss-apps-for-privacy-security- wiki!
+This repo is created to list out best open source app & service that are much better than Big Tech companies in respect to maintainance,good services,customer privacy friendly and even in security.So please do share with your friends and family because every one step makes a way to better a future and this project believe a better future for internet privacy & security.
